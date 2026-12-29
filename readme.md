@@ -1,6 +1,10 @@
 recipes (Chowdown)
 ===
 
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+</p>
+
 A simple, plaintext recipe database for hackers, filled with my recipes.
 
 ## About
